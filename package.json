@@ -54,5 +54,8 @@
     "typescript": "^5.7.0",
     "vite": "^6.0.0",
     "vitepress": "^1.6.4"
+  },
+  "volta": {
+    "node": "24.17.0"
   }
 }
